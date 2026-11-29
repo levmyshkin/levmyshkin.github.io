@@ -112,9 +112,8 @@ body {
   border-radius: 999px;
   background: var(--card);
   color: var(--muted);
-  font-size: 0.85rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
   backdrop-filter: blur(8px);
 }
 
@@ -257,8 +256,43 @@ main {
   }
 }
 
+/* Code editor: blinking cursor; on hover the lines are "typed" again one by one */
+.caret {
+  animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.code-lines rect {
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+
+.tile:hover .code-lines rect {
+  animation: type-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.tile:hover .code-lines rect:nth-child(2) { animation-delay: 0.08s; }
+.tile:hover .code-lines rect:nth-child(3) { animation-delay: 0.16s; }
+.tile:hover .code-lines rect:nth-child(4) { animation-delay: 0.24s; }
+.tile:hover .code-lines rect:nth-child(5) { animation-delay: 0.32s; }
+.tile:hover .code-lines rect:nth-child(6) { animation-delay: 0.4s; }
+.tile:hover .code-lines rect:nth-child(7) { animation-delay: 0.48s; }
+.tile:hover .code-lines rect:nth-child(8) { animation-delay: 0.56s; }
+
+@keyframes type-in {
+  from {
+    transform: scaleX(0);
+  }
+}
+
 .note {
   position: absolute;
+  font-weight: 600;
   color: #fff;
   font-size: 1.6rem;
   opacity: 0;
@@ -268,6 +302,15 @@ main {
 .n1 { left: 14%; top: 18%; }
 .n2 { left: 50%; top: 8%; }
 .n3 { right: 12%; top: 20%; }
+
+/* Code picture: the symbols float at the free edges beside the editor window */
+.code .note {
+  font-size: 1.15rem;
+}
+
+.code .n1 { left: 3%; top: 34%; }
+.code .n2 { left: auto; right: 2%; top: 22%; }
+.code .n3 { left: auto; right: 4%; top: 64%; }
 
 .tile:hover .note {
   animation: float-note 2.4s ease-out infinite;

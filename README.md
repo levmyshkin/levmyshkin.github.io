@@ -1,8 +1,8 @@
 # levmyshkin.github.io
 
-The front page of **https://levmyshkin.github.io/**: tiles that link to the courses, each published from its own
-repository as a sub-folder (for example [Learn Piano](https://github.com/levmyshkin/learn-piano) at
-`/learn-piano/`).
+The front page of **https://levmyshkin.github.io/**: tiles that link to the courses — projects published from their own
+repositories as sub-folders (for example [Learn Piano](https://github.com/levmyshkin/learn-piano) at
+`/learn-piano/`) and other sites (Learn Drupal → https://drupalbook.org/drupal/drupal-book).
 
 Plain HTML and CSS, no build step:
 
@@ -19,7 +19,7 @@ Plain HTML and CSS, no build step:
 
 In `index.html`, copy one `<a class="tile">…</a>` block inside `<section class="tiles">` and change:
 
-- `href` — the course address, e.g. `/learn-guitar/` (the repository name of the course);
+- `href` — the course address: `/learn-guitar/` for a course repository on GitHub Pages, or a full URL for another site;
 - `style="--from: …; --to: …"` — the two colours of the tile's gradient;
 - the picture in `<div class="tile-art">` (an inline SVG or an emoji);
 - the title, text and tags.
