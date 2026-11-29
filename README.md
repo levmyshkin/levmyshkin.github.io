@@ -55,9 +55,10 @@ git commit -m "Describe the change"
 git push
 ```
 
-## Google AdSense
+## Google Analytics and AdSense
 
-Every page has the AdSense script and the `google-adsense-account` meta tag for publisher
+Every page starts with the Google tag (`GTM-5FK3CZ33`, Google Analytics) and has the AdSense script and the
+`google-adsense-account` meta tag for publisher
 `ca-pub-1015104863221116`; `ads.txt` lists the same ID. In AdSense, add the site `levmyshkin.github.io`, then choose
 where ads appear under **Ads → Auto ads**.
 
