@@ -1,8 +1,9 @@
 # levmyshkin.github.io
 
 The front page of **https://levmyshkin.github.io/**: tiles that link to the courses — projects published from their own
-repositories as sub-folders (for example [Learn Piano](https://github.com/levmyshkin/learn-piano) at
-`/learn-piano/`) and other sites (Learn Drupal → https://drupalbook.org/drupal/drupal-book).
+repositories as sub-folders (for example [Learn Piano](https://github.com/levmyshkin/learn-piano) at `/learn-piano/` and
+[Learn Guitar](https://github.com/levmyshkin/learn-guitar) at `/learn-guitar/`) and other sites (Learn Drupal →
+https://drupalbook.org/drupal/drupal-book).
 
 Plain HTML and CSS, no build step:
 
